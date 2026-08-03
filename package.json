@@ -1,16 +1,23 @@
 {
     "name": "express-zod-endpoint",
-    "version": "0.0.1",
+    "version": "0.0.2",
     "description": "",
-    "main": "./dist/index.js",
-    "module": "./dist/index.mjs",
+    "main": "./dist/index.cjs",
+    "module": "./dist/index.js",
     "types": "./dist/index.d.ts",
     "type": "module",
-    "repository": {
-        "url": "https://github.com/redarasmy/express-zod-endpoint"
+    "exports": {
+        ".": {
+            "types": "./dist/index.d.ts",
+            "import": "./dist/index.js",
+            "require": "./dist/index.cjs"
+        }
     },
     "scripts": {
         "build": "tsup"
+    },
+    "repository": {
+        "url": "https://github.com/redarasmy/express-zod-endpoint"
     },
     "keywords": [
         "express",
